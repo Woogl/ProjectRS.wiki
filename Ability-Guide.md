@@ -47,11 +47,12 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
 
 ## Editing Effects
 
-<img width="555" height="91" alt="image" src="https://github.com/user-attachments/assets/2879c4ea-1d48-4b26-b4d9-45bd138f3ac8" />
+<img width="497" height="225" alt="image" src="https://github.com/user-attachments/assets/5f7dc258-ad49-4e8f-9d79-2ebe7009c987" />
 
 * **Effect Map** : Connect effects that should be applied at specific frames of the animation montage.  
-For detailed information on effects, refer to [**Effect Creation Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Creation-Guide)  
-For targeting (which actors the effects are applied to), refer to: (TODO)  
+* **Effect Map Data Table : You can also apply effects defined in a data table.
+> ℹ️ For detailed information on effects, refer to [**Effect Creation Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Creation-Guide)  
+> ℹ️ For detailed infomation on targeting (which actors the effects are applied to), refer to: (TODO)  
 
 ## Editing Cooldown
 
