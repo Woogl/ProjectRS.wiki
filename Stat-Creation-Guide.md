@@ -21,11 +21,6 @@ Stat tags are used during the initialization process of `RsAbilitySystemComponen
 We support simple formula-style scripts to manage various expressions that reference stats.
 These are especially useful in the effect table.
 
-## Supported Coefficient Stats
-Registered tags in `Coefficients` can be used in scripts.
-
-<img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
-
 ## Rules
 1. Basic arithmetic operators are supported. `+-*/`
 2. Round brackets parentheses are supported. `()`
@@ -37,6 +32,11 @@ Registered tags in `Coefficients` can be used in scripts.
 
 > `(Coefficient.HPmax.Target - Coefficient.HPcur.Target * 0.9)`  
 > = The value obtained by taking the target’s lost HP and multiplying it by 0.1.  
+
+## Supported Coefficient Stats
+Registered tags in `Coefficients` can be used in scripts.
+
+<img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
 
 ---
 
