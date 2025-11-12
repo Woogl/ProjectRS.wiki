@@ -9,8 +9,7 @@
 ---
 
 ## Targeting System 🎯
-### Targeting Guide
-(Writing...)
+### [Targeting Guide](https://github.com/Woogl/ProjectRS/wiki/Targeting-Guide)
 
 ---
 
