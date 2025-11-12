@@ -4,7 +4,7 @@ Stat is an attribute owned by each character.
 It can increase or decrease through buffs/debuffs, resource consumption, or growth.
 
 * **Examples**  
-Attack, Defense, CurrentHP, MaxMP
+Attack, Defense, Current HP, Max MP
 
 ---
 
