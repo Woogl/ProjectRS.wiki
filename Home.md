@@ -5,7 +5,7 @@
 
 # Technical Guides
 
-## 🧙 Gameplay Ability System
+## 🧙 Ability System
 ### Ability Making Guide
 ### Effect Making Guide
 ### Stat Making Guide
