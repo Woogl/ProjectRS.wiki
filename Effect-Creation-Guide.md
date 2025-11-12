@@ -68,8 +68,8 @@ Use `RsDamageEffectComponent` to create damage effects.
 
 * **Health Damage Coefficients** : Stats and coefficients used for health damage.
 * **Stagger Damage Coefficients** : Stats and coefficients used for stagger damage.
-* **Invincible Pierce** : If this value is greater than or equal to the target’s INV stat, the damage is applied.
-* **Super Armor Pierce** : If this value is greater than or equal to the target’s SUA stat, a hit reaction is triggered.
+* **Invincible Pierce** : If this value is greater than or equal to the target’s `INV` stat, the damage is applied.
+* **Super Armor Pierce** : If this value is greater than or equal to the target’s `SUA` stat, a hit reaction is triggered.
 * **Hit Reaction** : Hit reaction ability triggered on the target.
 * **Source Hit Stop Time** : Hit stop duration applied to the caster.
 * **Target Hit Stop Time**: Hit stop duration applied to the target.
