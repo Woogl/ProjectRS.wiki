@@ -50,7 +50,7 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
 <img width="497" height="225" alt="image" src="https://github.com/user-attachments/assets/5f7dc258-ad49-4e8f-9d79-2ebe7009c987" />
 
 * **Effect Map** : Connect effects that should be applied at specific frames of the animation montage.  
-* **Effect Map Data Table : You can also apply effects defined in a data table.
+* **Effect Map Data Table** : You can also apply effects defined in a data table.
 > ℹ️ For detailed information on effects, refer to [**Effect Creation Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Creation-Guide)  
 > ℹ️ For detailed infomation on targeting (which actors the effects are applied to), refer to: (TODO)  
 
