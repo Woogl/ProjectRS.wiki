@@ -9,7 +9,7 @@ Buff effect, Hit damage effect, Bleed effect
 >
 > Because their roles and responsibilities are different.  
 > An ability is a skill that a character actively or passively triggers, while an effect is the interaction produced by an ability.  
-> As an analogy, you can think of **an ability as the "gun"** a character holds, and **an effect as the “bullet”** fired from that gun.
+> You can think of **an ability as the "gun"** a character holds, and **an effect as the “bullet”** fired from that gun.
 
 ---
 
