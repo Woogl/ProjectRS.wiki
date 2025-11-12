@@ -9,7 +9,7 @@
 ---
 
 ## Targeting System 🎯
-### How To Use
+### Targeting Guide
 (Writing...)
 
 ---
