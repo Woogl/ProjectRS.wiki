@@ -1,8 +1,3 @@
-# Introducing Project RS
-(Writing...)
-
-***
-
 # Technical Guides
 
 ## Ability System 🧙
