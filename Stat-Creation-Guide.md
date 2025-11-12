@@ -18,7 +18,7 @@ Stat tags are used during the initialization process of `RsAbilitySystemComponen
 
 # Coefficient Script Guide
 
-We support simple formula-style scripts to manage various expressions that reference stats.
+We support simple formula-style scripts to manage various expressions that reference stats.  
 These are especially useful in the effect table.
 
 ## Rules
