@@ -120,7 +120,7 @@ This can be used to implement additional bonuses when damage successfully hits, 
 
 <img width="568" height="165" alt="image" src="https://github.com/user-attachments/assets/3fe6a99d-6dbd-4c69-a77c-c0a6546a094c" />  
 
-## Editing Stacking Rules
+## Editing Stacking Type
 Defines how stacks and durations behave when the same effect is applied multiple times.  
 Enter values appropriate for the desired stacking behavior.
 
