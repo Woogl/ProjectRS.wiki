@@ -16,7 +16,7 @@ The prefix for Ability assets is `GA_`.
 You can define interaction rules(Cancel, Block, etc.) with other abilities via Gameplay Tags.  
 
 > ℹ️ For more details on each tag field, refer to the document below:  
-> **[Using Gameplay Abilities in Unreal Engine by Epic Games 🔗](https://dev.epicgames.com/documentation/unreal-engine/using-gameplay-abilities-in-unreal-engine%23tags#tags)**
+> **[Using Gameplay Abilities in Unreal Engine by Epic Games 🔗](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-gameplay-abilities-in-unreal-engine#tags)**
 
 
 ## Editing Activation
