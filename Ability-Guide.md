@@ -65,7 +65,7 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
   * `On End`: Apply cooldown after the ability ends.
 * **Max Recharge Stacks** : If set to 2 or more, the ability becomes a “charge-based” ability.  
 (Examples: Overwatch Tracer’s Q, League of Legends Caitlyn’s W)
-* **Cooldown Gameplay Effect Class** : Class that defines the effect applied when setting cooldown. In most cases, use GE_Cooldown (default).
+* **Cooldown Gameplay Effect Class** : Class that defines the effect applied when setting cooldown. In most cases, use `GE_Cooldown` (default).
 
 ## Editing Cost
 
