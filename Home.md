@@ -10,7 +10,7 @@
 * These guides are for game designers creating abilities.
 ### [Ability Creation Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Creation-Guide)
 ### [Effect Creation Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Creation-Guide)
-### Stat Creation Guide
+### [Stat Creation Guide](https://github.com/Woogl/ProjectRS/wiki/Stat-Creation-Guide)
 
 ## 🎯 Targeting System
 ### How To Use
