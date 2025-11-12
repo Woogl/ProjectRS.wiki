@@ -42,7 +42,7 @@ Various gameplay effect components are provided to support different types of ef
 
 > ℹ️ If you need new features, please contact a programmer.
 
-### Stat Modification Effect Component
+### Stat Modification
 Use `RsModifierDataEffectComponent` to modify the target’s stats.
 
 <img width="548" height="199" alt="image" src="https://github.com/user-attachments/assets/16f91eee-2242-4c7c-9f67-15c78c82100d" />
@@ -52,7 +52,7 @@ If you configure it as shown in the screenshot, it will create an effect that in
 * **Stat** : Stat to be modified.
 * **Coefficients** : Stats and coefficients referenced when calculating the modification.
 
-### UI Data Component
+### UI Data
 Use `RsUIDataEffectComponent` to define the information displayed in the UI.
 
 <img width="541" height="144" alt="image" src="https://github.com/user-attachments/assets/5a5c329a-bcc1-4d30-a81a-dab7da072c68" />
@@ -61,7 +61,7 @@ Use `RsUIDataEffectComponent` to define the information displayed in the UI.
 * **Description** : Description text.
 * **Priority** : Display priority. Smaller values are displayed further to the left.
 
-### Damage Effect Component
+### Damage
 Use `RsDamageEffectComponent` to create damage effects.
 
 <img width="528" height="474" alt="image" src="https://github.com/user-attachments/assets/ac5924f5-387f-4a70-9296-b6ca7e67671e" />
@@ -79,7 +79,7 @@ Use `RsDamageEffectComponent` to create damage effects.
 * **Additional Target Effects** : Additional effects applied to the target after damage is applied.
 * **Damage Tags** : Tags used to identify the damage when needed.
 
-### Conditional Effect Component
+### Conditional Effect
 <img width="525" height="226" alt="image" src="https://github.com/user-attachments/assets/006a18db-0148-46d7-842e-826ca74b53d2" />
 
 Use `RsCanApplyEffectComponent` to create effects that are only applied under specific conditions.
@@ -89,7 +89,7 @@ Use `RsCanApplyEffectComponent` to create effects that are only applied under sp
 * **Value** : Value to compare against the target stat.
 * **Tag Requirements** : You can also use the target’s tags as conditions.
 
-## Cooldown Modification Component
+## Cooldown Modification
 Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldown.
 
 <img width="532" height="113" alt="image" src="https://github.com/user-attachments/assets/be64d8fb-523e-4a70-a14d-45208887c507" />
@@ -98,7 +98,7 @@ Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldo
 * **Modifing Type** : Whether to add to the current cooldown (Add) or overwrite it (Set).
 * **Amount** : Amount by which the cooldown value is changed.
 
-## Event Trigger Component
+## Event Trigger
 Use `RsSendGameplayEventEffectComponent` to trigger an event on the target.  
 This can be used to fire hit reaction abilities.
 
@@ -106,12 +106,12 @@ This can be used to fire hit reaction abilities.
 
 * **Event Tag** : Event tag to trigger.
 
-## Apply Additional Effects to Target Component
+## Additional Effects to Target
 Use `Apply Additional Effects` to apply additional GEs to the target.
 
 <img width="545" height="251" alt="image" src="https://github.com/user-attachments/assets/6cb0333e-2986-4f91-bcc7-e38f38fe0117" />
 
-## Apply Additional Effects to Source Component
+## Additional Effects to Source
 Use `RsAdditionalSourceEffectComponent` to apply GEs to the caster.
 This can be used to implement additional bonuses when damage successfully hits, etc.
 
