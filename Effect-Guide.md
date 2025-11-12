@@ -98,7 +98,7 @@ Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldo
 <img width="532" height="113" alt="image" src="https://github.com/user-attachments/assets/be64d8fb-523e-4a70-a14d-45208887c507" />
 
 * **Cooldown Tag** : Cooldown tag to modify.
-* **Modifing Type** : Whether to add to the current cooldown (Add) or overwrite it (Set).
+* **Modifing Type** : Whether to add to the current cooldown(`Add`) or overwrite it(`Set`).
 * **Amount** : Amount by which the cooldown value is changed.
 
 ### Event Trigger
