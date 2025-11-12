@@ -16,12 +16,12 @@
 ### How To Use
 
 ## UI System 🪟
-* Our UI system is based on UE5's Common UI.
+* Our UI system is based on UE5's Common UI.  
 ### UI Layer Guide
 ### MVVM Design Guide
 
 ## Camera System 📷
-* Our camera system is based on UE5's Gameplay Camera System.
+* Our camera system is based on UE5's Gameplay Camera System.  
 (Writing...)
 
 ## Party System 🧑‍🤝‍🧑
