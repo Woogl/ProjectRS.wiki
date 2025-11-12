@@ -37,3 +37,7 @@ Registered tags in `Coefficients` can be used in scripts.
 
 > `(Coefficient.HPmax.Target - Coefficient.HPcur.Target * 0.9)`  
 > = The value obtained by taking the target’s lost HP and multiplying it by 0.1.  
+
+---
+
+_End of Document_
