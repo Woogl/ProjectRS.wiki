@@ -78,6 +78,13 @@ For targeting (which actors the effects are applied to), refer to: (TODO)
 
 > ℹ️ For more details on each stat, refer to : (🔗 TODO)
 
+## Editing Event
+
+<img width="1196" height="544" alt="image" src="https://github.com/user-attachments/assets/60f45a34-53e6-4172-ba22-10d799451541" />
+
+
+`RsGameplayAbility` provides additional events and functions for implementing custom behavior.
+
 > ℹ️ If you need a special ability behavior or detailed technical support, please contact a programmer.
 
 ***
