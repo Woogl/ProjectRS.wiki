@@ -1,4 +1,4 @@
-## Definition
+# Definition
 
 An effect that influences a character’s stats or state.
 
