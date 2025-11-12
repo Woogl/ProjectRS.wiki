@@ -5,7 +5,7 @@ It can increase or decrease through buffs/debuffs, resource consumption, or grow
 
 ---
 
-## Register Stats
+# Register Stats
 
 > ⚠️ New `GameplayAttribute` classes can only be added via C++ code. Please contact a programmer.
 
@@ -16,22 +16,22 @@ Stat tags are used during the initialization process of `RsAbilitySystemComponen
 
 ---
 
-## Coefficient Script Guide
+# Coefficient Script Guide
 
 We support simple formula-style scripts to manage various expressions that reference stats.
 These are especially useful in the effect table.
 
-### Supported Coefficient Stats
+## Supported Coefficient Stats
 Registered tags in `Coefficients` can be used in scripts.
 
 <img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
 
-### Rules
+## Rules
 1. Basic arithmetic operators are supported. `+-*/`
 2. Round brackets parentheses are supported. `()`
 3. `Coefficient.@@@.Source` refers to the caster’s @@@ stat, and `Coefficient.@@@.Target` refers to the target’s @@@ stat.
 
-### Examples
+## Examples
 > `(Coefficient.ATK.Source * 0.8) + 150`  
 > = The value obtained by multiplying the caster’s ATK stat by 0.8 and adding a constant value of 150.  
 
