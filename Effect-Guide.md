@@ -146,7 +146,7 @@ When the effect expires, all stacks are removed at once.
   * **Stack Expiration Policy** : Clear Entire Stack
 
 > ℹ️ Any settings not covered in this document are considered programmer-level options.  
-> It is recommended not to modify them.  
+> It is recommended not to modify them directly.  
 >  (Modifiers, Executions, Gameplay Cue)
 
 ---
