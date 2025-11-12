@@ -1,11 +1,11 @@
-# Definition
+# Ability Definition
 Ability is skills or actions that a character can activate.
 * **Examples**  
 Normal attack skill, Ultimate skill, Groggy, Death
 
 ***
 
-# Creation Guide
+# Ability Creation Guide
 Create an Ability asset by inheriting from `RsGameplayAbility`, then edit its data.  
 The prefix for Ability assets is `GA_`.
 
