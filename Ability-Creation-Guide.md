@@ -16,7 +16,7 @@ The prefix for Ability assets is `GA_`.
 You can define interaction rules(Cancel, Block, etc.) with other abilities via Gameplay Tags.  
 
 > ℹ️ For more details on each tag field, refer to the document below:  
-> **[🔗 Using Gameplay Abilities in Unreal Engine by Epic Games](https://dev.epicgames.com/documentation/unreal-engine/using-gameplay-abilities-in-unreal-engine%23tags#tags)**
+> **[Using Gameplay Abilities in Unreal Engine by Epic Games 🔗](https://dev.epicgames.com/documentation/unreal-engine/using-gameplay-abilities-in-unreal-engine%23tags#tags)**
 
 
 ## Editing Activation
@@ -50,7 +50,7 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
 <img width="555" height="91" alt="image" src="https://github.com/user-attachments/assets/2879c4ea-1d48-4b26-b4d9-45bd138f3ac8" />
 
 * **Effect Map** : Connect effects that should be applied at specific frames of the animation montage.  
-For detailed information on effects, refer to: (TODO)  
+For detailed information on effects, refer to [**Effect Creation Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Creation-Guide)  
 For targeting (which actors the effects are applied to), refer to: (TODO)  
 
 ## Editing Cooldown
@@ -76,16 +76,15 @@ For targeting (which actors the effects are applied to), refer to: (TODO)
   * `GE_CostUP` : Consumes ultimate resource (Current Ultimate).
   * `GE_CostHP` : Consumes current health (Current Health).  
 
-> ℹ️ For more details on each stat, refer to : (🔗 TODO)
+> ℹ️ For more details on each stat, refer to [**Stat Creation Guide** 🔗](https://github.com/Woogl/ProjectRS/wiki/Stat-Creation-Guide)
 
 ## Editing Event
 
 <img height="450" alt="image" src="https://github.com/user-attachments/assets/60f45a34-53e6-4172-ba22-10d799451541" />
 
-
 `RsGameplayAbility` provides additional events and functions for implementing custom behavior.
 
-> ℹ️ If you need a special ability behavior or detailed technical support, please contact a programmer.
+> ℹ️ If you need a special behavior or detailed technical support, please contact a programmer.
 
 ***
 
