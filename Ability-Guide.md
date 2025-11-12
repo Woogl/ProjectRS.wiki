@@ -51,7 +51,7 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
 
 * **Effect Map** : Connect effects that should be applied at specific frames of the animation montage.  
 * **Effect Map Data Table** : You can also apply effects defined in a data table.
-> ℹ️ For detailed information on effects, refer to [**Effect Creation Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Creation-Guide)  
+> ℹ️ For detailed information on effects, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)  
 > ℹ️ For detailed infomation on targeting (which actors the effects are applied to), refer to: (TODO)  
 
 ## Editing Cooldown
@@ -77,7 +77,7 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
   * `GE_CostUP` : Consumes ultimate resource (Current Ultimate).
   * `GE_CostHP` : Consumes current health (Current Health).  
 
-> ℹ️ For more details on each stat, refer to [**Stat Creation Guide** 🔗](https://github.com/Woogl/ProjectRS/wiki/Stat-Creation-Guide)
+> ℹ️ For more details on each stat, refer to [**Stat Guide** 🔗](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
 
 ## Editing Event
 
