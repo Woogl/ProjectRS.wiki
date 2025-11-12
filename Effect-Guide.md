@@ -24,15 +24,18 @@ The prefix for Effect assets is `GE_`.
 
 Configure Duration "Policy", "Magnitude", and "Period" according to the effect you want to create.
 
-* **Instant Effect** : An effect that is applied immediately and permanently. (Example: Hit damage)
+* **Instant Effect** : An effect that is applied immediately and permanently.  
+  (Example: Hit damage)
   * **Duration Policy** : `Instant`
 
-* **Duration Effect** : An effect that applies for a certain duration, after which any changed stats are restored. (Example: Buff)
+* **Duration Effect** : An effect that applies for a certain duration, after which any changed stats are restored.  
+  (Example: Buff)
   * **Duration Policy** : `Has Duration`
   * **Duration Magnitude** : Desired duration
   * **Period** : 0
 
-* **Periodic Effect** : An effect that is repeatedly applied at a fixed interval over a certain duration. (Example: Damage over Time)
+* **Periodic Effect** : An effect that is repeatedly applied at a fixed interval over a certain duration.  
+  (Example: Damage over Time)
   * **Duration Policy** : `Has Duration`
   * **Duration Magnitude** : Desired duration
   * **Period** : Desired tick interval
