@@ -89,7 +89,7 @@ Use `RsCanApplyEffectComponent` to create effects that are only applied under sp
 * **Value** : Value to compare against the target stat.
 * **Tag Requirements** : You can also use the target’s tags as conditions.
 
-## Cooldown Modification
+### Cooldown Modification
 Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldown.
 
 <img width="532" height="113" alt="image" src="https://github.com/user-attachments/assets/be64d8fb-523e-4a70-a14d-45208887c507" />
@@ -98,7 +98,7 @@ Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldo
 * **Modifing Type** : Whether to add to the current cooldown (Add) or overwrite it (Set).
 * **Amount** : Amount by which the cooldown value is changed.
 
-## Event Trigger
+### Event Trigger
 Use `RsSendGameplayEventEffectComponent` to trigger an event on the target.  
 This can be used to fire hit reaction abilities.
 
@@ -106,12 +106,12 @@ This can be used to fire hit reaction abilities.
 
 * **Event Tag** : Event tag to trigger.
 
-## Additional Effects to Target
+### Additional Effects to Target
 Use `Apply Additional Effects` to apply additional GEs to the target.
 
 <img width="545" height="251" alt="image" src="https://github.com/user-attachments/assets/6cb0333e-2986-4f91-bcc7-e38f38fe0117" />
 
-## Additional Effects to Source
+### Additional Effects to Source
 Use `RsAdditionalSourceEffectComponent` to apply GEs to the caster.
 This can be used to implement additional bonuses when damage successfully hits, etc.
 
