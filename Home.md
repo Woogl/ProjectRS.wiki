@@ -5,7 +5,7 @@
 ### [Ability Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 ### [Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 ### [Stat Guide](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
-### Damage Effect Guide
+### [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
 
 ---
 
