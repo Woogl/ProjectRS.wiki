@@ -145,8 +145,9 @@ When the effect expires, all stacks are removed at once.
   * **Stack Period Reset Policy** : Refresh on Successful Application
   * **Stack Expiration Policy** : Clear Entire Stack
 
-> ℹ️ Any settings not covered in this document are considered programmer-level options, and it is recommended not to modify them.  
-> (Modifiers, Executions, Gameplay Cue)
+> ℹ️ Any settings not covered in this document are considered programmer-level options.  
+> It is recommended not to modify them.  
+>  (Modifiers, Executions, Gameplay Cue)
 
 ---
 
