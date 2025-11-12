@@ -80,10 +80,9 @@ If you don’t want random playback, override `SelectMontageToPlay()` function i
 > ℹ️ For more details on each stat, refer to [**Stat Guide** 🔗](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
 
 ## Editing Event
+`RsGameplayAbility` provides additional events and functions for implementing custom behavior.
 
 <img height="450" alt="image" src="https://github.com/user-attachments/assets/60f45a34-53e6-4172-ba22-10d799451541" />
-
-`RsGameplayAbility` provides additional events and functions for implementing custom behavior.
 
 > ℹ️ If you need a special behavior or detailed technical support, please contact a programmer.
 
