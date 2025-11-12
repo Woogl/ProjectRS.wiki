@@ -1,7 +1,7 @@
 # Definition
 
 Stat is an attribute owned by each character.  
-It can increase or decrease through buffs/debuffs, resource consumption, or growth.
+It can be modified through buffs/debuffs, skill cost, or growth.
 
 * **Examples**  
 Attack, Defense, Current HP, Max MP
