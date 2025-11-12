@@ -47,7 +47,7 @@ These are especially useful in effect data tables.
 > `Coefficient.HPmax.Target - Coefficient.HPcur.Target * 0.9`  
 > = The value obtained by taking the target’s lost HP and multiplying it by 0.1.  
 
-## Supported Coefficient Stats
+## Coefficient Stat Tags
 Registered tags in `Coefficients` can be used in scripts.
 
 <img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
