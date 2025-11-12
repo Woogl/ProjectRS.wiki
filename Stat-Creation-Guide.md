@@ -5,26 +5,26 @@ It can increase or decrease through buffs/debuffs, resource consumption, or grow
 
 ---
 
-## Register Stat
+## Register Stats
 
 > ⚠️ New `GameplayAttribute` classes can only be added via C++ code. Please contact a programmer.
 
 Mappings between stat tags and attribute is required.  
+Stat tags are used during the initialization process of `RsAbilitySystemComponent`.
 
-<img width="857" height="930" alt="image" src="https://github.com/user-attachments/assets/141c1828-dc88-4a97-907a-c5bdc4cf9684" />
-
-Stat tags are used during the initialization process of `RsAbilitySystemComponent`.  
-Coefficient tags are used in coefficient expressions within effects.
+<img width="866" height="731" alt="image" src="https://github.com/user-attachments/assets/ba3a1409-a63f-428f-b7a6-4d9768489ae6" />
 
 ---
 
-## Coefficient expression guide
+## Coefficient Script Guide
 
 We support simple formula-style scripts to manage various expressions that reference stats.
 These are especially useful in the effect table.
 
 ### Supported Coefficient Stats
-The tags and attributes registered in Coefficients above can be used in scripts.
+Registered tags in `Coefficients` can be used in scripts.
+
+<img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
 
 ### Rules
 1. Basic arithmetic operators are supported. `+-*/`
@@ -33,7 +33,7 @@ The tags and attributes registered in Coefficients above can be used in scripts.
 
 ### Examples
 > `(Coefficient.ATK.Source * 0.8) + 150`  
-> The value obtained by multiplying the caster’s ATK stat by 0.8 and adding a constant value of 150.  
+> = The value obtained by multiplying the caster’s ATK stat by 0.8 and adding a constant value of 150.  
 
 > `(Coefficient.HPmax.Target - Coefficient.HPcur.Target * 0.9)`  
-> The value obtained by taking the target’s lost HP and multiplying it by 0.1.  
+> = The value obtained by taking the target’s lost HP and multiplying it by 0.1.  
