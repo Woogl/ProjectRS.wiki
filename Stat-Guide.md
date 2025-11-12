@@ -12,7 +12,7 @@ Attack, Defense, CurrentHP, MaxMP
 `RsAbilitySet` is a data asset that defines the stats, abilities, effects granted to each character. It uses the `ABS_` prefix.  
 You can either enter stat tags and values directly in the ABS asset, or batch-edit them in a data table that uses `RsStatTableRow`.
 
-> ℹ️ For detailed information on Ability, refer to [Ability Guide 🔗](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
+> ℹ️ For detailed information on Ability, refer to [Ability Guide 🔗](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)  
 > ℹ️ For detailed information on Effect, refer to [Effect Guide 🔗](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 
 ---
