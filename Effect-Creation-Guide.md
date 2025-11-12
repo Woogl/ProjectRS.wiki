@@ -2,7 +2,7 @@
 
 An effect that influences a character’s stats or state.
 
-* **Examples** :  
+* **Examples**  
 Buff effect, Hit damage effect, Bleed effect
 
 > ❓ **Why are abilities and effects separated?**
