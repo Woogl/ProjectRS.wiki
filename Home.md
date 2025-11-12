@@ -6,10 +6,9 @@
 # Technical Guides
 
 ## 🧙 Ability System
-### Ability Making Guide
-### Effect Making Guide
-### Stat Making Guide
-
+### [Ability Creation Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Creation-Guide)
+### Effect Creation Guide
+### Stat Creation Guide
 
 ## 🎯 Targeting System
 ### How To Use
