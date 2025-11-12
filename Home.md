@@ -6,6 +6,8 @@
 # Technical Guides
 
 ## 🧙 Ability System
+* Our ability system is based on UE5's Gameplay Ability System(GAS).
+* These guides are for game designers creating abilities.
 ### [Ability Creation Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Creation-Guide)
 ### Effect Creation Guide
 ### Stat Creation Guide
