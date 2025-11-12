@@ -141,9 +141,9 @@ Every time an instance of the effect expires, the stack count decreases by 1 and
 When the effect expires, all stacks are removed at once.
   * **Stacking Type** : `Aggregate by Target`
   * **Stack Limit Count** : Desired maximum stack count
-  * **Stack Duration Refresh Policy** : Refresh on Successful Application
-  * **Stack Period Reset Policy** : Refresh on Successful Application
-  * **Stack Expiration Policy** : Clear Entire Stack
+  * **Stack Duration Refresh Policy** : `Refresh on Successful Application`
+  * **Stack Period Reset Policy** : `Refresh on Successful Application`
+  * **Stack Expiration Policy** : `Clear Entire Stack`
 
 > ℹ️ Any datas not covered in this document are considered programmer-level options.  
 > It is recommended not to modify them directly.  
