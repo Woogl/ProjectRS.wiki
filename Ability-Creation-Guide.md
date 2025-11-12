@@ -14,9 +14,10 @@ The prefix for Ability assets is `GA_`.
 <img width="508" height="329" alt="image" src="https://github.com/user-attachments/assets/cef14348-73ca-43a9-aba4-15a4a7a4e2c2" />
 
 You can define interaction rules(Cancel, Block, etc.) with other abilities via Gameplay Tags.  
-For more details on each tag field, refer to the document below:
 
-https://dev.epicgames.com/documentation/ko-kr/unreal-engine/using-gameplay-abilities-in-unreal-engine#%ED%83%9C%EA%B7%B8
+> ℹ️ For more details on each tag field, refer to the document below:  
+> **[🔗 Using Gameplay Abilities in Unreal Engine by Epic Games](https://dev.epicgames.com/documentation/unreal-engine/using-gameplay-abilities-in-unreal-engine%23tags#tags)**
+
 
 ## Editing Activation
 
@@ -56,19 +57,14 @@ For targeting (which actors the effects are applied to), refer to: (TODO)
 
 <img width="505" height="165" alt="image" src="https://github.com/user-attachments/assets/5874c8ce-8ce2-43ad-a268-355fbb380374" />
 
-* **Cooldown Tag** :
- Tag used to identify the cooldown. If different abilities share the same cooldown tag, they share the same cooldown.
-* **Cooldown Duration** :
- Cooldown duration in seconds.
-* **Cooldown Apply Timing** :
- Select when the cooldown is applied.
+* **Cooldown Tag** : Tag used to identify the cooldown. If different abilities share the same cooldown tag, they share the same cooldown.
+* **Cooldown Duration** : Cooldown duration in seconds.
+* **Cooldown Apply Timing** : Select when the cooldown is applied.
   * `On Activate`: Apply cooldown when the ability is activated.
   * `On End`: Apply cooldown after the ability ends.
-* **Max Recharge Stacks** :
-If set to 2 or more, the ability becomes a “charge-based” ability.
+* **Max Recharge Stacks** : If set to 2 or more, the ability becomes a “charge-based” ability.  
 (Examples: Overwatch Tracer’s Q, League of Legends Caitlyn’s W)
-* **Cooldown Gameplay Effect Class** :
- Class that defines the effect applied when setting cooldown. In most cases, use GE_Cooldown (default).
+* **Cooldown Gameplay Effect Class** : Class that defines the effect applied when setting cooldown. In most cases, use GE_Cooldown (default).
 
 ## Editing Cost
 
@@ -78,12 +74,11 @@ If set to 2 or more, the ability becomes a “charge-based” ability.
 * **Cost Gameplay Effect Class** : Class that defines the cost effect.
   * `GE_CostMP` : Consumes skill resource (Current Mana).
   * `GE_CostUP` : Consumes ultimate resource (Current Ultimate).
-  * `GE_CostHP` : Consumes current health (Current Health).
-    For more details on each stat, refer to : (TODO)
+  * `GE_CostHP` : Consumes current health (Current Health).  
 
-> 
-> ℹ️ If you need a special cooldown or a special cost behavior, please contact a programmer.
-> 
+> ℹ️ For more details on each stat, refer to : (🔗 TODO)
+
+> ℹ️ If you need a special ability behavior or detailed technical support, please contact a programmer.
 
 ***
 
