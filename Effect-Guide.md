@@ -115,13 +115,13 @@ Use `Apply Additional Effects` to apply additional GEs to the target.
 <img width="545" height="251" alt="image" src="https://github.com/user-attachments/assets/6cb0333e-2986-4f91-bcc7-e38f38fe0117" />
 
 ### Additional Effects to Source
-Use `RsAdditionalSourceEffectComponent` to apply GEs to the caster.
+Use `RsAdditionalSourceEffectComponent` to apply GEs to the caster.  
 This can be used to implement additional bonuses when damage successfully hits, etc.
 
 <img width="568" height="165" alt="image" src="https://github.com/user-attachments/assets/3fe6a99d-6dbd-4c69-a77c-c0a6546a094c" />  
 
 ## Editing Stacking Rules
-Defines how stacks and durations behave when the same effect is applied multiple times.
+Defines how stacks and durations behave when the same effect is applied multiple times.  
 Enter values appropriate for the desired stacking behavior.
 
 <img width="562" height="168" alt="image" src="https://github.com/user-attachments/assets/0c1ab747-c0eb-4cd2-8bea-cb3e3c6dcbbd" />
