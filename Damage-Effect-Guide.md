@@ -2,7 +2,7 @@
 
 # Definition
 
-A kind of Effect that can reduce health, or stagger stats.
+A kind of Effect that can reduce health, and stagger stats.
 
 —-
 
