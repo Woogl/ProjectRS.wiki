@@ -29,7 +29,7 @@ It is useful for creating passive abilities.
 * **Activation Input Action** : Assign the Input Action that must be triggered to activate the ability.
 Use this when creating active skills for player characters.
 
-## Editing UI Display Infos
+## Editing UI Display Data
 
 <img width="609" height="142" alt="image" src="https://github.com/user-attachments/assets/548daa4c-5b62-4a31-aa85-b59a621c3edf" />
 
