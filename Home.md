@@ -4,8 +4,9 @@
 * Our ability system is based on UE5's Gameplay Ability System(GAS).
 ### [Ability Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 ### [Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
+#### Effect Table Guide
+#### [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
 ### [Stat Guide](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
-### [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
 
 ---
 
