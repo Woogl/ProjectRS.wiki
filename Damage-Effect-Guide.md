@@ -12,7 +12,7 @@ Our game uses the `GE_Damage` asset to apply all damage.
 
 # Creation Guide
 ## Using Effect Asset
-You can create damage effect asset with the `RsDamageEffectComponent`.
+You can create damage effect asset with the `RsDamageEffectComponent`.  
 See [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide#damage).
 
 ## Using Damage Table
