@@ -20,7 +20,7 @@ The prefix for Effect assets is `GE_`.
 
 ## Editing Duration Type
 
-<img width="755" height="191" alt="image" src="https://github.com/user-attachments/assets/07d36b31-4e0b-4bc7-ad34-bf9787e280ae" />
+<img alt="image" src="https://github.com/user-attachments/assets/07d36b31-4e0b-4bc7-ad34-bf9787e280ae" />
 
 Configure Duration "Policy", "Magnitude", and "Period" according to the effect you want to create.
 
@@ -48,7 +48,7 @@ Various gameplay effect components are provided to support different types of ef
 ### Stat Modification
 Use `RsModifierDataEffectComponent` to modify the target’s stats.
 
-<img width="548" height="199" alt="image" src="https://github.com/user-attachments/assets/16f91eee-2242-4c7c-9f67-15c78c82100d" />
+<img alt="image" src="https://github.com/user-attachments/assets/16f91eee-2242-4c7c-9f67-15c78c82100d" />
 
 If you configure it as shown in the screenshot, it will create an effect that increases the target’s `ATK` stat by `(caster’s Attack stat * 1.5) + 100`.
 
@@ -58,7 +58,7 @@ If you configure it as shown in the screenshot, it will create an effect that in
 ### UI Data
 Use `RsUIDataEffectComponent` to define the information displayed in the UI.
 
-<img width="541" height="144" alt="image" src="https://github.com/user-attachments/assets/5a5c329a-bcc1-4d30-a81a-dab7da072c68" />
+<img alt="image" src="https://github.com/user-attachments/assets/5a5c329a-bcc1-4d30-a81a-dab7da072c68" />
 
 * **Icon** : Icon image.
 * **Description** : Description text.
@@ -67,7 +67,7 @@ Use `RsUIDataEffectComponent` to define the information displayed in the UI.
 ### Damage
 Use `RsDamageEffectComponent` to create damage effects.
 
-<img width="528" height="474" alt="image" src="https://github.com/user-attachments/assets/ac5924f5-387f-4a70-9296-b6ca7e67671e" />
+<img alt="image" src="https://github.com/user-attachments/assets/ac5924f5-387f-4a70-9296-b6ca7e67671e" />
 
 * **Health Damage Coefficients** : Stats and coefficients used for health damage.
 * **Stagger Damage Coefficients** : Stats and coefficients used for stagger damage.
@@ -83,7 +83,7 @@ Use `RsDamageEffectComponent` to create damage effects.
 * **Damage Tags** : Tags used to identify the damage when needed.
 
 ### Conditional Effect
-<img width="525" height="226" alt="image" src="https://github.com/user-attachments/assets/006a18db-0148-46d7-842e-826ca74b53d2" />
+<img alt="image" src="https://github.com/user-attachments/assets/006a18db-0148-46d7-842e-826ca74b53d2" />
 
 Use `RsCanApplyEffectComponent` to create effects that are only applied under specific conditions.
 
@@ -95,7 +95,7 @@ Use `RsCanApplyEffectComponent` to create effects that are only applied under sp
 ### Cooldown Modification
 Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldown.
 
-<img width="532" height="113" alt="image" src="https://github.com/user-attachments/assets/be64d8fb-523e-4a70-a14d-45208887c507" />
+<img alt="image" src="https://github.com/user-attachments/assets/be64d8fb-523e-4a70-a14d-45208887c507" />
 
 * **Cooldown Tag** : Cooldown tag to modify.
 * **Modifing Type** : Whether to add to the current cooldown(`Add`) or overwrite it(`Set`).
@@ -105,26 +105,26 @@ Use `RsCooldownEffectComponent` to create effects that modify a skill’s cooldo
 Use `RsSendGameplayEventEffectComponent` to trigger an event on the target.  
 This can be used to fire hit reaction abilities.
 
-<img width="590" height="62" alt="image" src="https://github.com/user-attachments/assets/f88d4cc3-f001-4d27-bee0-61a5040dac94" />
+<img alt="image" src="https://github.com/user-attachments/assets/f88d4cc3-f001-4d27-bee0-61a5040dac94" />
 
 * **Event Tag** : Event tag to trigger.
 
 ### Additional Effects to Target
 Use `Apply Additional Effects` to apply additional GEs to the target.
 
-<img width="545" height="251" alt="image" src="https://github.com/user-attachments/assets/6cb0333e-2986-4f91-bcc7-e38f38fe0117" />
+<img alt="image" src="https://github.com/user-attachments/assets/6cb0333e-2986-4f91-bcc7-e38f38fe0117" />
 
 ### Additional Effects to Source
 Use `RsAdditionalSourceEffectComponent` to apply GEs to the caster.  
 This can be used to implement additional bonuses when damage successfully hits, etc.
 
-<img width="568" height="165" alt="image" src="https://github.com/user-attachments/assets/3fe6a99d-6dbd-4c69-a77c-c0a6546a094c" />  
+<img alt="image" src="https://github.com/user-attachments/assets/3fe6a99d-6dbd-4c69-a77c-c0a6546a094c" />  
 
 ## Editing Stacking Type
 Defines how stacks and durations behave when the same effect is applied multiple times.  
 Enter values appropriate for the desired stacking behavior.
 
-<img width="562" height="168" alt="image" src="https://github.com/user-attachments/assets/0c1ab747-c0eb-4cd2-8bea-cb3e3c6dcbbd" />
+<img alt="image" src="https://github.com/user-attachments/assets/0c1ab747-c0eb-4cd2-8bea-cb3e3c6dcbbd" />
 
 * **None** : No stacking is used. The effect is applied each time without considering whether the same effect already exists.
   * **Stacking Type** : `None`
