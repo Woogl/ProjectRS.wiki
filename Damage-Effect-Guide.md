@@ -6,7 +6,7 @@ Our game uses the `GE_Damage` asset to apply all damage.
 ---
 
 # Damage Pipeline
-<img alt="image" src="https://github.com/user-attachments/assets/bfb4e1ca-d8a2-404a-bf8f-69003aaaaa61" />
+<img alt="image" src="https://github.com/user-attachments/assets/ccdd12dc-c3b7-461c-ae2c-f4beffe8b764" />
 
 ---
 
