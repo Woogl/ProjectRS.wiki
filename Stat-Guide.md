@@ -44,7 +44,7 @@ These are especially useful in effect data tables.
 > `(Coefficient.ATK.Source * 0.8) + 150`  
 > = The value obtained by multiplying the caster’s ATK stat by 0.8 and adding a constant value of 150.  
 
-> `(Coefficient.HPmax.Target - Coefficient.HPcur.Target) * 0.9`  
+> `Coefficient.HPmax.Target - Coefficient.HPcur.Target * 0.9`  
 > = The value obtained by taking the target’s lost HP and multiplying it by 0.1.  
 
 ## Coefficient Stat Tags
