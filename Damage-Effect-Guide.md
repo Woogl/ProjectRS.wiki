@@ -1,12 +1,12 @@
 # Definition
 
-A kind of Effect that can reduce health, and stagger stats.
+A kind of Effect that can reduce health, and stagger stats.  
 Our game uses the `GE_Damage` asset to apply all damage.
 
 ---
 
 # Damage Pipeline
-<img width="972" height="673" alt="image" src="https://github.com/user-attachments/assets/bfb4e1ca-d8a2-404a-bf8f-69003aaaaa61" />
+<img alt="image" src="https://github.com/user-attachments/assets/bfb4e1ca-d8a2-404a-bf8f-69003aaaaa61" />
 
 ---
 
@@ -17,6 +17,6 @@ See [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide
 
 ## Using Damage Table
 You can edit damage values using the `RsDamageTableRow` data table.  
-It’s easy to bulk-edit, and manage datas.
-<img width="1920" height="279" alt="image" src="https://github.com/user-attachments/assets/1f44e30a-144d-4b77-b364-342d4cc05509" />
+It’s easy to bulk-edit and manage data.
+<img alt="image" src="https://github.com/user-attachments/assets/1f44e30a-144d-4b77-b364-342d4cc05509" />
 
