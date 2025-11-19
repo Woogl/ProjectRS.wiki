@@ -12,7 +12,7 @@ Attack, Defense, Current HP, Max MP
 `RsAbilitySet` is a data asset that defines the stats, abilities, effects granted to each character. It uses the `ABS_` prefix.  
 You can either edit stat tags and values directly in the ABS asset, or batch-edit them in a data table that uses `RsAttributeTableRow`.
 
-<img width="1024" alt="image" src="https://github.com/user-attachments/assets/2aa5ad8f-114a-45b2-8e86-3fdb4761c931" />
+<img alt="image" src="https://github.com/user-attachments/assets/2aa5ad8f-114a-45b2-8e86-3fdb4761c931" />
 
 > ℹ️ For detailed information on Ability, refer to [**Ability Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)  
 > ℹ️ For detailed information on Effect, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
@@ -26,7 +26,7 @@ You can either edit stat tags and values directly in the ABS asset, or batch-edi
 Mappings between stat tags and attribute is required.  
 Stat tags are used during the initialization process of `RsAbilitySystemComponent`.
 
-<img width="866" height="731" alt="image" src="https://github.com/user-attachments/assets/ba3a1409-a63f-428f-b7a6-4d9768489ae6" />
+<img alt="image" src="https://github.com/user-attachments/assets/ba3a1409-a63f-428f-b7a6-4d9768489ae6" />
 
 ---
 
@@ -50,7 +50,7 @@ These are especially useful in effect data tables.
 ## Coefficient Stat Tags
 Registered tags in `Coefficients` can be used in coefficient scripts.
 
-<img width="880" height="322" alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
+<img alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
 
 ---
 
