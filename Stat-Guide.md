@@ -8,7 +8,7 @@ Attack, Defense, Current HP, Max MP
 
 ---
 
-# Ability Set Guide
+# Attribute Table Guide
 `RsAbilitySet` is a data asset that defines the stats, abilities, effects granted to each character. It uses the `ABS_` prefix.  
 You can either edit stat tags and values directly in the ABS asset, or batch-edit them in a data table that uses `RsAttributeTableRow`.
 
