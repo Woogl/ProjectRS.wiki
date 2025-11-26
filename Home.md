@@ -18,7 +18,7 @@
 ## UI System 🪟
 * Our UI system is based on UE5's Common UI.  
 ### [UI Layer Guide](https://github.com/Woogl/ProjectRS/wiki/UI-Layer-Guide)
-### [MVVM Design Guide](https://github.com/Woogl/ProjectRS/wiki/MVVM-Development-Guide)
+### [MVVM Development Guide](https://github.com/Woogl/ProjectRS/wiki/MVVM-Development-Guide)
 
 ---
 
