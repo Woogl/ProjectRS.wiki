@@ -11,7 +11,7 @@ Attack, Lock-on
 ## Anim Notifies
 
 The Anim Notifies below support targeting.  
-`AN_HitScan`, `ANS_HitTrace`, `AN_WeaponScan`, `ANS_WeaponTrace`, `AN_EventToTarget`, `AN_LockOn`, `ANS_TurnAround`, `ANS_MoveTo`, `AN_TeleportTo`
+* `AN_HitScan`, `ANS_HitTrace`, `AN_WeaponScan`, `ANS_WeaponTrace`, `AN_EventToTarget`, `AN_LockOn`, `ANS_TurnAround`, `ANS_MoveTo`, `AN_TeleportTo`
 
 <img alt="image" src="https://github.com/user-attachments/assets/46a38834-05b5-44ef-a83d-c7e959d1adbd" />
 
