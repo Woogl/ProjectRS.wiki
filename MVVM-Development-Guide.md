@@ -68,11 +68,13 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 
 ## Data Bindings
 
-<img alt="image" src="https://github.com/user-attachments/assets/abd936a6-79dd-4ed9-9292-a664eddfef0d" />
+1. Open widget blueprint.  
+2. Add appropriate ViewModel in widget blueprint.  
+3. Choose target widget as a data destination.
+4. Bind ViewModel's data getter function as a binding source.  
+5. Set bind direction. I usually use `One way to widget` or `One time to widget`.
 
-Open widget blueprint and add appropriate viewmodel.
-Choose target widget as a data destination, and bind view model's data getter function as a binding source.
-There are bind direction options. I usually use "One way to widget" or "One time to widget" option.
+<img alt="image" src="https://github.com/user-attachments/assets/abd936a6-79dd-4ed9-9292-a664eddfef0d" />
 
 ### One way to widget
 Updates data that needs runtime refresh.  
