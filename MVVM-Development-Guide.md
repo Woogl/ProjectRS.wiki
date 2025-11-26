@@ -38,13 +38,13 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 > ⚠️ A Model must never reference a ViewModel!!! ⚠️
 
 ## Types of ViewModels
-**1. Singleton ViewModel**  
+### 1. Singleton ViewModel
 * Only one instance exists, and widgets share the same ViewModel.
   * Example: `RsPartyViewModel`, `RsBattleViewModel`
 * Use Resolver as the Creation Type.
   * Example: `RsPartyViewModelResolver`
 
-**2. Non-Singleton ViewModel**  
+### 2. Non-Singleton ViewModel
 * Multiple instances can be created, and each widget creates the ViewModel it needs.
   * Example: `RsCharacterViewModel`, `RsAbilityViewModel`
 * Use Manual as the Creation Type.
