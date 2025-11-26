@@ -39,7 +39,7 @@ Information for sorting detected results. You can sort in ascending/descending o
 
 Parameters additionally required by some AnimNotifies.
 
-* **SocketName**  
+* **Socket Name**  
 Used when targeting relative to a specific socket on the character mesh.
 
 * **Offset**  
