@@ -53,7 +53,7 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 ### Creation Function
 **1. Singleton ViewModel**  
 * Create a class inheriting from `MVVMContextResolver` and override `CreateInstance()`.
-* If an existing singleton ViewModel already exists, reuse it.
+* If an existing singleton ViewModel instance already exists, reuse it.
 
 **2. Non-singleton ViewModel**
 * Create a factory function like `Create…ViewModel()` that takes the Model as an argument.
