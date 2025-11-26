@@ -93,7 +93,7 @@ Used for data that only needs to be set once when the UI is created.
 * `MVVMConversionLibrary` : Type-converting library for view binding.
 * If you can’t get necessary delegates from the Model, you may use Tick binding.
   * Example: cooldown display in `RsAbilityViewModel`
-* When needed, a ViewModel can request changes from the Model.
+* When needed, a ViewModel can request changes to the Model.
   * Example: `RsAbilityViewModel::TryActivateAbility()`
 
 ---
