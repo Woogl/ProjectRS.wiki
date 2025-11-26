@@ -67,12 +67,12 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 * `Getter` : View binding interface used by widgets.
 * `Setter` : Each Setter requests data updates to the appropriate Getter via Field Notify.
 
-### Common Bindings
-**1. One way to widget**  
+## Common Bindings
+### One way to widget
 Updates data that needs runtime refresh.  
 Can be used only on Field Notify functions or variables.
 
-**2. One time to widget**
+### One time to widget
 Used for data that only needs to be set once when the UI is created.
 
 For how to use this in Unreal Engine, refer to the document below:  
