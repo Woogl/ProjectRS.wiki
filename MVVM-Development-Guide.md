@@ -66,7 +66,7 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 * `Getter` : View binding interface used by widgets.
 * `Setter` : Each Setter requests data updates to the appropriate Getter via Field Notify.
 
-## Common Bindings
+## Data Bindings
 ### One way to widget
 Updates data that needs runtime refresh.  
 Can be used only on Field Notify functions or variables.
