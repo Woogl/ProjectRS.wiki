@@ -70,6 +70,10 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 
 <img alt="image" src="https://github.com/user-attachments/assets/abd936a6-79dd-4ed9-9292-a664eddfef0d" />
 
+Open widget blueprint and add appropriate viewmodel.
+Choose target widget as a data destination, and bind view model's data getter function as a binding source.
+There are bind direction options. I usually use "One way to widget" or "One time to widget" option.
+
 ### One way to widget
 Updates data that needs runtime refresh.  
 Can be used only on Field Notify functions or variables.
