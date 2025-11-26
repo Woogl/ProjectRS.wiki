@@ -67,6 +67,9 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 * `Setter` : Each Setter requests data updates to the appropriate Getter via Field Notify.
 
 ## Data Bindings
+
+<img alt="image" src="https://github.com/user-attachments/assets/abd936a6-79dd-4ed9-9292-a664eddfef0d" />
+
 ### One way to widget
 Updates data that needs runtime refresh.  
 Can be used only on Field Notify functions or variables.
@@ -77,7 +80,7 @@ Used for data that only needs to be set once when the UI is created.
 > ℹ️ For how to use this in Unreal Engine, refer to the document : [**UMG Viewmodel - UE5 document 🔗**](https://dev.epicgames.com/documentation/en/unreal-engine/umg-viewmodel-for-unreal-engine)
 
 ## Other Guidelines
-* When designing ViewModels, it’s recommended to split them into reusable pieces.
+* When designing ViewModel classes, it’s recommended to split them into reusable pieces.
 * It’s also good to create a Composite ViewModel that bundles multiple ViewModels together.
   * Example: `RsCharacterViewModel` includes `RsHealthSetViewModel` for that character, etc.
 * Getters should process data into forms that can be directly bound in WBP.
