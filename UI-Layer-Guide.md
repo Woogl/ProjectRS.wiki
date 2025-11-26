@@ -34,10 +34,9 @@ If Is Back Handler is checked, pressing the Esc key closes the UI.
 ---
 
 # How to Display and Hide UI in a Layer
-<img alt="image" src="https://github.com/user-attachments/assets/4b8a1762-20ed-494d-93c8-2099659536b4" />
-
 To open UI, use `PushContentToLayerForPlayer()` to place it on the appropriate layer.  
-To close UI, use `PopContentFromLayer()` or `DeactivateWidget()`.
+To close UI, use `PopContentFromLayer()` or `DeactivateWidget()`.  
+<img alt="image" src="https://github.com/user-attachments/assets/4b8a1762-20ed-494d-93c8-2099659536b4" />
 
 ---
 
