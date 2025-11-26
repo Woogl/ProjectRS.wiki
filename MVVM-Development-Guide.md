@@ -4,33 +4,33 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 
 <img alt="image" src="https://github.com/user-attachments/assets/fb311a07-0b38-4f90-a092-6a4829591d1a" />
 
-**Model**  
+### Model  
 * Handles the game’s business logic.
   * Example: `RsGameplayAbility`
 
-**View**  
+### View 
 * Handles the game’s presentation logic.
   * Example: `WBP_SkillButton`
 
-**ViewModel**  
+### ViewModel  
 * Passes values from the Model to the View through data binding.
   * Example: `RsAbilityViewModel`
 
 # Advantages of MVVM
-**Separation of Concerns**  
-Business logic and presentation logic are completely separated, which makes maintenance and collaboration easier.  
-Because UI cannot directly access the business logic, the chance of bugs is reduced.  
-It removes complex logic from widget code or Blueprints.  
+### Separation of Concerns
+* Business logic and presentation logic are completely separated, which makes maintenance and collaboration easier.  
+* Because UI cannot directly access the business logic, the chance of bugs is reduced.  
+* It removes complex logic from widget code or Blueprints.  
 
-**Better Performance**  
-Traditional widget property binding runs every tick even when updates aren’t needed, wasting performance.  
-MVVM view binding uses Field Notify so it updates only when necessary, giving better performance.  
-Data binding also shortens value-access logic and minimizes type casting.
+### Better Performance  
+* Traditional widget property binding runs every tick even when updates aren’t needed, wasting performance.  
+* MVVM view binding uses Field Notify so it updates only when necessary, giving better performance.  
+* Data binding also shortens value-access logic and minimizes type casting.
 
-**Reusability**  
-ViewModels are not tied to a specific UI.  
-So a well-designed ViewModel can be reused across multiple UIs to speed up development.  
-You can also combine multiple ViewModels within one UI to display different kinds of information.
+### Reusability 
+* ViewModels are not tied to a specific UI.  
+* So a well-designed ViewModel can be reused across multiple UIs to speed up development.  
+* You can also combine multiple ViewModels within one UI to display different kinds of information.
 
 ---
 
