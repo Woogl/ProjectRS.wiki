@@ -88,7 +88,7 @@ Used for data that only needs to be set once when the UI is created.
 * If you can’t get necessary delegates from the Model, you may use Tick binding.
   * Example: cooldown display in `RsAbilityViewModel`
 * When needed, a ViewModel can request changes from the Model.
-  * Example: `TryActivateAbility()` in `RsAbilityViewModel`
+  * Example: `RsAbilityViewModel::TryActivateAbility()`
 
 ---
 
