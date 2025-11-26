@@ -79,11 +79,11 @@ For how to use this in Unreal Engine, refer to the document below:
 [**UMG viewmodel for unreal engine 🔗**](https://dev.epicgames.com/documentation/en/unreal-engine/umg-viewmodel-for-unreal-engine)
 
 ## Other Guidelines
-* When designing ViewModels, it’s best to split them into reusable pieces.
+* When designing ViewModels, it’s recommended to split them into reusable pieces.
 * It’s also good to create a Composite ViewModel that bundles multiple ViewModels together.
-  * Example: RsCharacterViewModel includes RsHealthSetViewModel for that character, etc.
+  * Example: `RsCharacterViewModel` includes `RsHealthSetViewModel` for that character, etc.
 * Getters should process data into forms that can be directly bound in WBP.
-* `MVVMConversionLibrary` : A library that processes (type-converts) data for view binding.
+* `MVVMConversionLibrary` : Type-converting library for view binding.
 * If you can’t get necessary delegates from the Model, you may use Tick binding.
   * Example: cooldown display in `RsAbilityViewModel`
 * When needed, a ViewModel can request changes from the Model.
