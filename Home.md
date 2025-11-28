@@ -25,7 +25,7 @@
 ## Camera System 📷
 * Our camera system is based on UE5's Gameplay Camera System.  
 ### Lock-On System Guide
-### Camera Rig Guide
+### Action Camera Guide
 
 ---
 
