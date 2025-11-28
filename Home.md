@@ -4,8 +4,8 @@
 * Our ability system is based on UE5's Gameplay Ability System.
 ### [Ability Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 ### [Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
-#### Effect Table Guide
-#### [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
+* Effect Table Guide
+* [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
 ### [Stat Guide](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
 
 ---
@@ -24,8 +24,8 @@
 
 ## Camera System 📷
 * Our camera system is based on UE5's Gameplay Camera System.  
+### Camera Perspective Guide
 ### Lock-On System Guide
-### Action Camera Guide
 
 ---
 
