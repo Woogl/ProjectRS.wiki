@@ -1,7 +1,7 @@
 # Technical Guides
 
 ## Ability System 🧙
-* Our ability system is based on UE5's Gameplay Ability System.
+Aility system is based on UE5's Gameplay Ability System.
 ### [Ability Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 ### [Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 * Effect Table Guide
@@ -16,14 +16,14 @@
 ---
 
 ## UI System 🪟
-* Our UI system is based on UE5's Common UI.  
+UI system is based on UE5's Common UI.  
 ### [UI Layer Guide](https://github.com/Woogl/ProjectRS/wiki/UI-Layer-Guide)
 ### [MVVM Development Guide](https://github.com/Woogl/ProjectRS/wiki/MVVM-Development-Guide)
 
 ---
 
 ## Camera System 📷
-* Our camera system is based on UE5's Gameplay Camera System.  
+Camera system is based on UE5's Gameplay Camera System.  
 ### Camera Perspective Guide
 ### Lock-On System Guide
 
