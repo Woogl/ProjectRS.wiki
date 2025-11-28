@@ -1,7 +1,7 @@
 # Technical Guides
 
 ## Ability System 🧙
-* Our ability system is based on UE5's Gameplay Ability System(GAS).
+* Our ability system is based on UE5's Gameplay Ability System.
 ### [Ability Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 ### [Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 #### Effect Table Guide
@@ -24,10 +24,10 @@
 
 ## Camera System 📷
 * Our camera system is based on UE5's Gameplay Camera System.  
-(Writing...)
+### Lock-On System Guide
+### Camera Rig Guide
 
 ---
 
 ## AI System 🧠
 (Writing...)
-
