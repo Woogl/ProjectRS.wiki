@@ -15,7 +15,7 @@ MVVM (Model–View–ViewModel) is a design pattern you can use when developing 
 * Passes values from the Model to the View through data binding.
   * Example: `RsAbilityViewModel`
 
-## Advantages of MVVM
+# Advantages of MVVM
 ### Separation of Concerns
 * Business logic and presentation logic are completely separated, which makes maintenance and collaboration easier.  
 * Because UI cannot directly access the business logic, the chance of bugs is reduced.  
