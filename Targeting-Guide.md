@@ -57,9 +57,9 @@ Higher values allow more precise targeting, but overly large values may cause pe
 > <img alt="image" src="https://github.com/user-attachments/assets/f500c5db-c04b-4235-8c9e-b46b0026fff4" />
 
 
-# Main APIs
+# Blueprint Functions
 
-<img alt="image" src="https://github.com/user-attachments/assets/d9019700-7cb3-4acd-84a9-3398d0e3878b" />
+<img alt="image" src="https://github.com/user-attachments/assets/8501a0e9-9141-40a2-81e1-616856f1e8ae" />
 
 ---
 
@@ -67,13 +67,13 @@ Higher values allow more precise targeting, but overly large values may cause pe
 
 **rs.Targeting.ShowDebug [0/1]**
 
-Outputs/displays the targeting range.
+Show the targeting debug shape.
 Displays the range in green on successful detection, and red on failure.
 
 **rs.Targeting.DebugTime [Sec]**
 
-Sets how long the targeting range stays visible when displayed.
-Default duration is 0.5 seconds.
+Set how long the targeting debug shape stays.
+Default debug time is 0.5 seconds.
 
 ---
 
