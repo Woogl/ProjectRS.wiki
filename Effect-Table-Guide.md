@@ -51,7 +51,11 @@ Open the ability asset and enter the data table and RowName you want to use.
 * **Effect Tables**: Enter the effect data tables to use. The damage data table can also be used.
 * **Effect Map Data Table**: Select the RowName of the effect to use from the data table.
 
-## Blueprint function
+## Blueprint Function
+
+Blueprint functions can use both the effect data table and the damage data table.
+
+<img alt="image" src="https://github.com/user-attachments/assets/e27aa8fa-76c9-4512-8254-192fb278276d" />
 
 ---
 
