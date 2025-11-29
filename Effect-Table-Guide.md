@@ -11,7 +11,7 @@ For each effect type, how the table data is used is designed by the designer, an
 > ⚠️ We abandon standardization and reuse for effect types except damage.  
 > This is because standardizing and reusing effect types causes the following issues:
 > * It requires designers to have implementation knowledge.
-> * As a result, it reduces designers’ freedom to design tables.
+> * It reduces designers’ freedom to design tables.
 
 ## Responsibilities of Designer
 
