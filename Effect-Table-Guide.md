@@ -1,5 +1,5 @@
 # Definition
-Effect table is a data table for managing the data used by effects.
+Effect table is a data table for managing the data used by effects.  
 It is designed by planners and implemented by programmers.
 
 ***
