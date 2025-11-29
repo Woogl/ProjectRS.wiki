@@ -1,12 +1,12 @@
 # Definition
 A data table for managing the data used by effects.  
-It is designed by planners and implemented by programmers.
+It is designed by designer and implemented by programmers.
 
 ***
 
 # Development Principle
 
-For each effect type, how the table data is used is designed by the planner, and the programmer implements it exactly as specified.
+For each effect type, how the table data is used is designed by the designer, and the programmer implements it exactly as specified.
 
 > ⚠️ We abandon standardization and reuse for effect types except damage.  
 > This is because standardizing and reusing effect types causes the following issues:
