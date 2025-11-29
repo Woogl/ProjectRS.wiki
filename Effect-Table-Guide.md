@@ -28,15 +28,15 @@ They also support designers so that they can use the table data exactly as descr
 
 <img alt="image" src="https://github.com/user-attachments/assets/754253db-7c29-487a-b784-68e0264bffd6" />
 
-* **RowName**: Primary key (FName)
-* **EffectClass**: Gameplay Effect asset path (FString)
+* **Row Name**: Primary key (FName)
+* **Effect Class**: Gameplay Effect asset path (FString)
 * **Key1**: Parameter key used by designers (FName)
 * **Value1**: Parameter value used by designers (FString)  
 ......
 * **Key9**: Parameter key used by designers (FName)
 * **Value9**: Parameter value used by designers (FString) 
 * **Duration**: Duration of the effect
-* **EffectName**: UI display name
+* **Effect Name**: UI display name
 * **Description**: UI display description
 ---
 
