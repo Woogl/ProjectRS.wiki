@@ -45,7 +45,7 @@ They also support designers so that they can use the table data exactly as descr
 ## Used in abilities
 Open the ability asset and enter the data table and RowName you want to use.
 
-<img alt="image" src="https://github.com/user-attachments/assets/01223472-bc66-4325-8bd7-8cf44ac2b25a" />
+<img alt="image" src="https://github.com/user-attachments/assets/0bad4ba0-2dd1-4ccd-8342-4b384a2ac5ee" />
 
 * **Effect Map**: Used when you want to select an effect class directly without using the effect table.
 * **Effect Tables**: Enter the effect data tables to use. The damage data table can also be used.
