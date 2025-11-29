@@ -1,5 +1,5 @@
 # Definition
-Effect table is a data table for managing the data used by effects.  
+A data table for managing the data used by effects.  
 It is designed by planners and implemented by programmers.
 
 ***
@@ -26,14 +26,16 @@ They also support designers so that they can use the table data exactly as descr
 
 # Effect Table Columns
 
+<img alt="image" src="https://github.com/user-attachments/assets/754253db-7c29-487a-b784-68e0264bffd6" />
+
 * **RowName**: Primary key (FName)
 * **EffectClass**: Gameplay Effect asset path (FString)
 * **Key1**: Parameter key used by designers (FName)
-* **Value1**: Parameter value used by designers (FString)
-...
-* **Key9**: (omitted)
-* **Value9**: (omitted)
-* **Duration**: Duration of the effect.
+* **Value1**: Parameter value used by designers (FString)  
+......
+* **Key9**: Parameter key used by designers (FName)
+* **Value9**: Parameter value used by designers (FString) 
+* **Duration**: Duration of the effect
 * **EffectName**: UI display name
 * **Description**: UI display description
 ---
@@ -42,6 +44,8 @@ They also support designers so that they can use the table data exactly as descr
 
 Open the ability asset and enter the data table and RowName you want to use.
 
+<img alt="image" src="https://github.com/user-attachments/assets/01223472-bc66-4325-8bd7-8cf44ac2b25a" />
+
 * **Effect Map**: Used when you want to select an effect class directly without using the effect table.
-* **Effect Tables**: Enter the effect data tables to use.
+* **Effect Tables**: Enter the effect data tables to use. The damage data table can also be used.
 * **Effect Map Data Table**: Select the RowName of the effect to use from the data table.
