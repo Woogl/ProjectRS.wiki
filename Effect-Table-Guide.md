@@ -50,7 +50,8 @@ Open the ability asset and enter the data table and RowName you want to use.
 * **Effect Tables**: Enter the effect data tables to use. The damage data table can also be used.
 * **Effect Map Data Table**: Select the RowName of the effect to use from the data table.
 * **Effect Map**: Used when you want to select an custom `RsGameplayEffect` directly without using the effect table.  
-  For more details on `RsGameplayEffect`, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
+
+> ℹ️ For more details on `RsGameplayEffect`, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 
 ## Blueprint Function
 
