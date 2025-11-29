@@ -26,17 +26,16 @@ They also support designers so that they can use the table data exactly as descr
 
 # Effect Table Columns
 
-* Name: Primary key (FName)
-
-* EffectType: Effect asset path (FString)
-
-* Key1: Parameter key used by planners (FName)
-
-* Value1: Parameter value used by planners (FString)
+* **RowName**: Primary key (FName)
+* **EffectClass**: Gameplay Effect asset path (FString)
+* **Key1**: Parameter key used by designers (FName)
+* **Value1**: Parameter value used by designers (FString)
 ...
-* Key9: (omitted)
-* Value9: (omitted)
-
+* **Key9**: (omitted)
+* **Value9**: (omitted)
+* **Duration**: Duration of the effect.
+* **EffectName**: UI display name
+* **Description**: UI display description
 ---
 
 # How to Use Effects in Abilities
