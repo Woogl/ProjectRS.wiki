@@ -9,6 +9,23 @@ Melee attack damage, Bullet damage
 # Damage Pipeline
 <img alt="image" src="https://github.com/user-attachments/assets/ccdd12dc-c3b7-461c-ae2c-f4beffe8b764" />
 
+## Damage Application Rules
+Damage effects and damage-blocking effects are governed by the “Pierce” and “Tier” rules.
+Higher numbers indicate stronger effects.
+
+### Tier
+The priority used to block damage, or to break through damage blocking.
+
+### Pierce
+Can penetrate damage-blocking effects of the same or lower Tier.
+
+## Damage Formula
+> Final Damage = Base Damage * Critical Multiplier * Defense Multiplier * Groggy Multiplier  
+> * Base Damage = Σ(Each stat * Each coefficient)  
+> * Critical Multiplier = if critical hit, (1 + Critical Damage * 0.01), otherwise 1  
+> * Reduction Multiplier = 190 / (190 + Defense)  
+> * Groggy Multiplier = if groggy, 1.6, otherwise 1
+
 ---
 
 # Creation Guide
