@@ -53,7 +53,7 @@ Open the ability asset and enter the data table and RowName you want to use.
 
 ## Blueprint Function
 
-Blueprint functions can use both the effect data table and the damage data table.
+In Blueprints, you can apply effects using a data table.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e27aa8fa-76c9-4512-8254-192fb278276d" />
 
