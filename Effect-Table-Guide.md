@@ -42,6 +42,7 @@ They also support designers so that they can use the table data exactly as descr
 
 # How to Use Effect Table in Abilities
 
+## Used in abilities
 Open the ability asset and enter the data table and RowName you want to use.
 
 <img alt="image" src="https://github.com/user-attachments/assets/01223472-bc66-4325-8bd7-8cf44ac2b25a" />
@@ -49,3 +50,9 @@ Open the ability asset and enter the data table and RowName you want to use.
 * **Effect Map**: Used when you want to select an effect class directly without using the effect table.
 * **Effect Tables**: Enter the effect data tables to use. The damage data table can also be used.
 * **Effect Map Data Table**: Select the RowName of the effect to use from the data table.
+
+## Blueprint function
+
+---
+
+_End of Document_
