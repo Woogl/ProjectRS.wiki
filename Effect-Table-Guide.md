@@ -40,7 +40,7 @@ They also support designers so that they can use the table data exactly as descr
 * **Description**: UI display description
 ---
 
-# How to Use Effects in Abilities
+# How to Use Effect Table in Abilities
 
 Open the ability asset and enter the data table and RowName you want to use.
 
