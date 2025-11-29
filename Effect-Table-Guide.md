@@ -1,6 +1,6 @@
 # Definition
 A data table for managing the data used by effects.  
-It is designed by designer and implemented by programmers.
+It is designed by designers and implemented by programmers.
 
 ***
 
