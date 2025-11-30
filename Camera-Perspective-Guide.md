@@ -1,6 +1,6 @@
-# Third Person View
+# Third-Person View
 
-# First Person View
+# First-Person View
 
 # Top View
 
