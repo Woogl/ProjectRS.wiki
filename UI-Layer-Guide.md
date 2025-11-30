@@ -40,4 +40,4 @@ To close UI, use `PopContentFromLayer()` or `DeactivateWidget()`.
 
 ---
 
-**End of Document**
+_End of Document_
