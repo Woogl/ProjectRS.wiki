@@ -43,7 +43,7 @@ You can also switch the camera perspective during gameplay.
 
 ![UnrealEditor-Win64-DebugGame_WuKzqCAg5U](https://github.com/user-attachments/assets/fb5b10b3-371c-4256-ad7a-81cf367688ce)
 
-It’s used when temporary camera adjustments are needed, such as for skill or cutscenes.  
+It’s used when temporary camera adjustments are needed, such as for skills or cutscenes.  
 
 ---
 
