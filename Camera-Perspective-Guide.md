@@ -11,31 +11,31 @@ You can also switch the camera perspective during gameplay.
 
 ## Third-Person View
 
-<img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/bee48631-e435-4e3e-8c2e-04ad4dad24a5" />
+<img alt="520470925-bee48631-e435-4e3e-8c2e-04ad4dad24a5" src="https://github.com/user-attachments/assets/71eff841-dfdc-48a0-a036-032a32f992e8" />
 
 * Examples: Genshin Impact, God of War
 
 ## First-Person View
 
-<img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/08dd744a-bdda-4757-bb3c-d0a498f82d56" />
+<img alt="520471056-08dd744a-bdda-4757-bb3c-d0a498f82d56" src="https://github.com/user-attachments/assets/2d6a61e7-16e9-4ed4-8656-c3da364475b1" />
 
 * Examples: Call of Duty, Apex Legends
 
 ## Shoulder View
 
-<img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/e85c5c14-9198-4994-a5b8-a07ca8c82e94" />
+<img alt="520470985-e85c5c14-9198-4994-a5b8-a07ca8c82e94" src="https://github.com/user-attachments/assets/d4069b67-1c5c-4185-8300-43cc89d7e589" />
 
 * Examples: Dead Space, The Last of Us
 
 ## Top-Down View
 
-<img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/127b8ddd-26a4-46f1-ab79-222d9f7eab19" />
+<img alt="520471119-127b8ddd-26a4-46f1-ab79-222d9f7eab19" src="https://github.com/user-attachments/assets/920ba58e-5de9-4c3c-8ca2-da9f25972f56" />
 
 * Examples: League of Legends
 
 ## Side-Scroll View
 
-<img width="60%" height="60%" alt="image" src="https://github.com/user-attachments/assets/ef34f747-d2e4-4c1c-bf0c-da4061803f0a" />
+<img alt="520471094-ef34f747-d2e4-4c1c-bf0c-da4061803f0a" src="https://github.com/user-attachments/assets/1e09988e-7241-4416-acf9-97830e4752e3" />
 
 * Examples: Dungeon Fighter Online
 
