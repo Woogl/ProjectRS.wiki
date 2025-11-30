@@ -49,14 +49,16 @@ It’s used when temporary camera adjustments are needed, such as for skills or 
 
 # Blueprints
 
-## AN_SwitchCameraView
+## Anim Notify
+
+### AN_SwitchCameraView
 This is an AnimNotify used to switch the camera perspective during an animation montage.
 
 <img alt="image" src="https://github.com/user-attachments/assets/da6e0a18-ca47-4dbe-80ca-3af1823f9666" />
 
 * **Camera Rig** : The camera view after the change.
 
-## ANS_ActionCamera
+### ANS_ActionCamera
 
 This is an AnimNotify used to temporarily switch camera perspective to Action View during an animation montage.
 
