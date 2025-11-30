@@ -26,7 +26,7 @@ UI system is based on UE5's Common UI.
 ## Camera System 📷
 Camera system is based on UE5's Gameplay Camera System.  
 ### [Camera Perspective Guide](https://github.com/Woogl/ProjectRS/wiki/Camera-Perspective-Guide)
-### Lock-On System Guide
+### Lock-On Guide
 
 ---
 
