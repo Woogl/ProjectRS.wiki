@@ -23,8 +23,8 @@ Higher numbers indicate stronger effects.
 ## Damage Formula
 > Final Damage = Base Damage * Critical Multiplier * Reduction Multiplier * Groggy Multiplier  
 > * Base Damage = Σ(Each stat * Each coefficient)  
-> * Critical Multiplier = if critical hit, (1 + CRTdmg.Source * 0.01), otherwise 1  
-> * Reduction Multiplier = 190 / (190 + DEF.Target)  
+> * Critical Multiplier = if critical hit, (1 + Source’s CRTdmg * 0.01), otherwise 1  
+> * Reduction Multiplier = 190 / (190 + Target’s DEF)  
 > * Groggy Multiplier = if groggy, 1.6, otherwise 1
 
 ---
