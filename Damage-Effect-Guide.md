@@ -21,7 +21,7 @@ Higher numbers indicate stronger effects.
 > * A Damage with `SUA Pierce 1` can trigger a hit reaction in a character with `SUA Tier 1`.
 
 ## Damage Formula
-> Final Damage = Base Damage * Critical Multiplier * Defense Multiplier * Groggy Multiplier  
+> Final Damage = Base Damage * Critical Multiplier * Reduction Multiplier * Groggy Multiplier  
 > * Base Damage = Σ(Each stat * Each coefficient)  
 > * Critical Multiplier = if critical hit, (1 + Critical Damage * 0.01), otherwise 1  
 > * Reduction Multiplier = 190 / (190 + Defense)  
