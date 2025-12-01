@@ -49,7 +49,7 @@ It’s used when temporary camera adjustments are needed, such as for skills or 
 
 # Blueprints
 
-## Anim Notify
+## Animation Notify
 
 ### AN_SwitchCameraView
 This is an AnimNotify used to switch the camera perspective during an animation montage.
@@ -60,7 +60,7 @@ This is an AnimNotify used to switch the camera perspective during an animation 
 
 ### ANS_ActionCamera
 
-This is an AnimNotify used to temporarily switch camera perspective to Action View during an animation montage.
+This is an AnimNotifyState used to temporarily switch camera perspective to Action View during an animation montage.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c65b36ab-683b-4af8-a9c4-74f0214588a5" />
 
