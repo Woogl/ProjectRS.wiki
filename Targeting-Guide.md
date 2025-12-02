@@ -70,7 +70,7 @@ Higher values allow more precise targeting, but overly large values may cause pe
 Show the targeting debug shape.
 Displays the range in green on successful detection, and red on failure.
 
-**rs.Targeting.DebugTime [Sec]**
+**rs.Targeting.DebugTime [sec]**
 
 Set how long the targeting debug shape stays.
 Default debug time is 0.5 seconds.
