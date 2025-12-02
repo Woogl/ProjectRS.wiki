@@ -27,7 +27,7 @@ A list of tags that are granted to the character from the start.
 
 ---
 
-# Character Ability System Initialization Process
+# Ability System Initialization Process
 
 ## Player Character
 The `RsPlayerCharacter` has a `PlayerState`, and the `AbilitySystemComponent` is located in the `PlayerState`.  
