@@ -36,7 +36,7 @@ Since there is a character owned on the client side, the ASC is initialized at t
 <img alt="image" src="https://github.com/user-attachments/assets/e4fa293c-020f-46b0-9ccb-c1d1dc7654a7" />
 
 ## Enemy Character
-The `RsEnemyCharacter` doesn't have a `PlayerState`, and its `AbilitySystemComponent` is located in the character.  
+The `RsEnemyCharacter` doesn't have a `PlayerState`, and the `AbilitySystemComponent` is located in the character.  
 Since all enemy characters are managed on the server side, the server initializes the ASC at the character's `BeginPlay()` timing.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e99d0aff-e55e-4056-80dc-2297594b12ea" />
