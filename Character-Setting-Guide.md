@@ -19,7 +19,7 @@ A list of effects that are granted to the character from the start.
 ## Granted Attributes
 A list of the character’s initial attributes (stats).
 It can also be initialized using a data table composed of `RsAttributeTableRow`.
-> ℹ️ For detailed information on Attribute(Stat), refer to [**Stat Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
+> ℹ️ For detailed information on Attribute, refer to [**Stat Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
 
 ## Granted Tags
 A list of tags that are granted to the character from the start.
