@@ -29,13 +29,13 @@ A list of tags that are granted to the character from the start.
 
 # Character Initialization Process
 
-## RsPlayerCharacter
+## Player Character
 The `RsPlayerCharacter` has a `PlayerState`, and the `AbilitySystemComponent` is located in the `PlayerState`.  
 Since there is a character owned on the client side, the ASC is initialized at the `OnRep_PlayerState()` timing.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e4fa293c-020f-46b0-9ccb-c1d1dc7654a7" />
 
-## RsEnemyCharacter
+## Enemy Character
 The `RsEnemyCharacter` doesn't have a `PlayerState`, and its `AbilitySystemComponent` is located in the character.  
 Since all enemy characters are managed on the server side, the server initializes the ASC at the character's `BeginPlay()` timing.
 
