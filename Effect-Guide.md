@@ -81,6 +81,7 @@ Use `RsDamageEffectComponent` to create damage effects.
 * **Additional Source Effects** : Additional effects applied to the caster after damage is applied.
 * **Additional Target Effects** : Additional effects applied to the target after damage is applied.
 * **Damage Tags** : Tags used to identify the damage when needed.
+> ℹ️ For more details on damage, refer to [**Damage Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
 
 ### Conditional Effect
 <img alt="image" src="https://github.com/user-attachments/assets/006a18db-0148-46d7-842e-826ca74b53d2" />
