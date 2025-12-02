@@ -2,7 +2,7 @@
 
 `RsAbilitySet` is a data set needed to initialize a character’s ability system.  
 You can create an `RsAbilitySet` asset and use it by adding it to the `AbilitySets` variable in the character BP.  
-The prefix for Ability assets is `ABS_`.  
+The prefix for AbilitySet is `ABS_`.  
 
 It consists of a specific character’s initial abilities, effects, attributes, and tags.  
 For descriptions of each component, please refer to the details below.  
