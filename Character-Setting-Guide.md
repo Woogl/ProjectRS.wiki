@@ -29,4 +29,12 @@ A list of tags that are granted to the character from the start.
 
 # Character Initialization Process
 
-_(Writting...)_
+## RsPlayerCharacter
+<img alt="image" src="https://github.com/user-attachments/assets/e4fa293c-020f-46b0-9ccb-c1d1dc7654a7" />
+
+## RsEnemyCharacter
+<img alt="image" src="https://github.com/user-attachments/assets/e99d0aff-e55e-4056-80dc-2297594b12ea" />
+
+---
+
+_End of Document_
