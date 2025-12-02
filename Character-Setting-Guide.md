@@ -1,19 +1,31 @@
-(Writting...)
-
 # Ability Set
-Ability Set is a data set for initializing character's ability system.
-It contains specific character's abilities, effects, attributes, and tags.
+
+`RsAbilitySet` is a data set needed to initialize a character’s ability system.  
+The prefix for Ability assets is `ABS_`.  
+
+It consists of a specific character’s initial abilities, effects, attributes, and tags.  
+For descriptions of each component, please refer to the details below.  
+
+<img alt="image" src="https://github.com/user-attachments/assets/15145f2f-8295-4223-951a-d7eb2cf5bc93" />
 
 ## Granted Abilities
+A list of abilities that the character has from the start.
+> ℹ️ For detailed information on Ability, refer to [**Ability Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 
 ## Granted Effects
+A list of effects that are granted to the character from the start.
+> ℹ️ For detailed information on Effect, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 
 ## Granted Attributes
+A list of the character’s initial attributes (stats).
+It can also be initialized using a data table composed of `RsAttributeTableRow`.
+> ℹ️ For detailed information on Attribute(Stat), refer to [**Stat Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
 
 ## Granted Tags
+A list of tags that are granted to the character from the start.
 
 ---
 
 # Character Initialization Process
 
----
+_(Writting...)_
