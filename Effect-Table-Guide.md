@@ -6,10 +6,10 @@ It is designed by designers and implemented by programmers.
 
 # Development Principle
 
-For each effect type, how the table data is used is specified by the designer, and the programmer implements it exactly as specified.
+For each effect, how the table data is used is specified by the designer, and the programmer implements it exactly as specified.
 
-> ⚠️ We abandon standardization and reuse for effect types except damage.  
-> This is because standardizing and reusing effect types causes the following issues:
+> ⚠️ We abandon standardization and reuse for effect except damage.  
+> This is because standardizing and reusing effect causes the following issues:
 > * It requires designers to have implementation knowledge.
 > * It reduces designers’ freedom to game design.
 
