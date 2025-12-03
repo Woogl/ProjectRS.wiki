@@ -61,4 +61,8 @@ In Blueprints, you can apply effects using a data table.
 
 ---
 
+# Effect Development Guide for Programmer
+
+_Writting…_
+
 _End of Document_
