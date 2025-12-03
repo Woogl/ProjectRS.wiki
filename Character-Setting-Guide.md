@@ -14,7 +14,7 @@ A list of abilities that the character has from the start.
 > ℹ️ For detailed information on Ability, refer to [**Ability Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 
 ## Granted Effects
-A list of effects that are granted to the character from the start.
+A list of effects that apply to the character from the start.
 > ℹ️ For detailed information on Effect, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 
 ## Granted Attributes
@@ -23,7 +23,7 @@ It can also be initialized using a data table composed of `RsAttributeTableRow`.
 > ℹ️ For detailed information on Attribute, refer to [**Stat Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
 
 ## Granted Tags
-A list of tags that are granted to the character from the start.
+A list of tags that are added to the character from the start.
 
 ---
 
