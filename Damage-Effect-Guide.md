@@ -25,7 +25,7 @@ Higher numbers indicate stronger effects.
 > * Base Damage = Σ(Each stat * Each coefficient)  
 > * Critical Multiplier = if critical hit, (1 + Source’s CRTdmg * 0.01), otherwise 1  
 > * Reduction Multiplier = 190 / (190 + Target’s DEF)  
-> * Groggy Multiplier = if groggy, 1.6, otherwise 1
+> * Groggy Multiplier = if target is groggy, 1.6, otherwise 1
 
 ---
 
