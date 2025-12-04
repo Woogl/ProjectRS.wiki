@@ -31,7 +31,7 @@ A list of tags that are added to the character from the start.
 
 ## Player Character
 The `RsPlayerCharacter` has a `PlayerState`, and the `AbilitySystemComponent` is located in the `PlayerState`.  
-Since there is a character owned on the client side, the ASC is initialized at the `OnRep_PlayerState()` timing.
+Since there is a character owned by the client, the ASC is initialized at the `OnRep_PlayerState()` timing.
 
 <img alt="image" src="https://github.com/user-attachments/assets/e4fa293c-020f-46b0-9ccb-c1d1dc7654a7" />
 
