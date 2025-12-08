@@ -59,7 +59,7 @@ end note
 -->
 
 ## Enemy Character
-Since all `RsEnemyCharacter`s are server-owned, their ASCs are initialized on the server during `BeginPlay()`.
+Because all `RsEnemyCharacter`s are server-owned, their ASCs are initialized on the server during `BeginPlay()`.
 
 <img alt="image" src="https://github.com/user-attachments/assets/c1c90bea-bbe4-4cf3-86c0-f42c35109af4" />
 
