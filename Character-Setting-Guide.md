@@ -29,17 +29,50 @@ A list of tags that are added to the character from the start.
 
 # Ability System Initialization Process
 
-## Player Character
-The `RsPlayerCharacter` has a `PlayerState`, and the `AbilitySystemComponent` is located in the `PlayerState`.  
-Since there is a character owned by the client, the ASC is initialized at the `OnRep_PlayerState()` timing.
+In our game, the `RsAbilitySystemComponent` is located on the `RsCharacterBase`. Therefore, the ASC's owner and avatar actor is the character.  
+This is because each party member character is an independent combat entity, and resurrection or respawn during combat rarely occurs in this game.  
+The `RsPlayerState` will be focused on managing user account-related information (user ID, account level, access time).
 
-<img alt="image" src="https://github.com/user-attachments/assets/e4fa293c-020f-46b0-9ccb-c1d1dc7654a7" />
+## Player Character
+The `RsPlayerCharacter`’s ASC is initialized on the server during `PossessedBy()`.  
+Because some characters are client-owned, the ASC is also initialized on the client when `OnRep_Controller()` is called.
+
+<img alt="image" src="https://github.com/user-attachments/assets/efc91d4e-9530-42c0-b6d8-1f1ef1299dc7" />
+
+<!--
+@startuml RsPlayerCharacter ASC Initialization
+alt Server-side
+ARsPlayerCharacter -> ARsPlayerCharacter : PossessedBy()
+ARsPlayerCharacter -> URsAbilitySystemComponent : InitAbilityActorInfo()
+
+else Client-side
+ARsPlayerCharacter -> ARsPlayerCharacter : OnRep_Controller()
+ARsPlayerCharacter -> URsAbilitySystemComponent : InitAbilityActorInfo()
+
+end
+
+URsAbilitySystemComponent -> URsAbilitySystemComponent : InitAbilitySet()
+note left
+    Grant Abilities / Effects / Attributes / Tags 
+end note
+@enduml
+-->
 
 ## Enemy Character
-The `RsEnemyCharacter` doesn't have a `PlayerState`, and the `AbilitySystemComponent` is located in the character.  
-Since all enemy characters are owned by the server, the server initializes the ASC at the character's `BeginPlay()` timing.
+Since all `RsEnemyCharacter`s are server-owned, their ASCs are initialized on the server during `BeginPlay()`.
 
-<img alt="image" src="https://github.com/user-attachments/assets/e99d0aff-e55e-4056-80dc-2297594b12ea" />
+<img alt="image" src="https://github.com/user-attachments/assets/c1c90bea-bbe4-4cf3-86c0-f42c35109af4" />
+
+<!--
+@startuml RsEnemyCharacter Initialization
+ARsEnemyCharacter -> ARsEnemyCharacter : BeginPlay()
+ARsEnemyCharacter -> URsAbilitySystemComponent : InitAbilityActorInfo()
+URsAbilitySystemComponent -> URsAbilitySystemComponent : InitAbilitySet()
+note left
+    Grant Abilities / Effects / Attributes / Tags 
+end note
+@enduml
+-->
 
 ---
 
