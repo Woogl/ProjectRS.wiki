@@ -4,6 +4,7 @@
 Aility system is based on UE5's Gameplay Ability System.
 ### [Ability Guide](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)
 * Animation Notify Guide
+* Projectile Guide
 ### [Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 * [Effect Table Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Table-Guide)
 * [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
