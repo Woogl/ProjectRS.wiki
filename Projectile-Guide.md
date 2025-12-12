@@ -35,12 +35,16 @@ You can either use a GE asset directly or reference an effect data table.
 > ℹ️ For more details on Effect, refer to [**🔗 Effect Guide**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)  
 > ℹ️ For more details on Effect table, refer to [**🔗 Effect Table Guide**](https://github.com/Woogl/ProjectRS/wiki/Effect-Table-Guide)  
 
-## Effect Filter
+## Target Filter
 
-<img width="377" height="277" alt="image" src="https://github.com/user-attachments/assets/83152b3c-bee2-4759-aab9-c3e0e5a632da" />
+<img alt="image" src="https://github.com/user-attachments/assets/83152b3c-bee2-4759-aab9-c3e0e5a632da" />
 
+You can filter the targets to which an effect is applied based on team conditions or tag conditions.  
 Handles filtering for effect application targets using team and tag conditions.
 * **Max Effect Apply Count**: Limit on effect application counts (0 means no limit).
+
+
+> ℹ️ For more details on Target filter, refer to [**🔗 Targeting Guide**](https://github.com/Woogl/ProjectRS/wiki/Targeting-Guide)  
 
 ---
 
