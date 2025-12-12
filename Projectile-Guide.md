@@ -13,9 +13,9 @@ Create an actor blueprint class by inheriting from `RsProjectile`.
 
 ## Collision & Visual
 
-<img alt="image" src="https://github.com/user-attachments/assets/f164a0bf-8440-4d9a-8380-8967ca255fa7" />
+<img alt="image" src="https://github.com/user-attachments/assets/53c7b515-f134-43dd-a892-c17b5dada756" />
 
-* **Collision**: A component used to check collision detection with targets. Set an appropriate capsule size.
+* **Collision**: A component used to check collision detection with targets. Set an appropriate sphere size.
 * **Projectile Movement**: A component that handles the movement of the projectile.
   * **Initial Speed**: Initial speed of projectile.
   * **Max Speed**: Limit on speed of projectile.
