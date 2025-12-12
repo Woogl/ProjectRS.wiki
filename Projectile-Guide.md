@@ -23,8 +23,7 @@ Create an actor blueprint class by inheriting from `RsProjectile`.
   * **Is Homing Projectile**: If true, projectile will accelerate to target.  
   etc.
 
-Add visual elements using the Mesh components or Niagara effects of your choice.
-
+Add visual components using the Mesh or Niagara effects of your choice.
 
 ## Effect on Hit
 
@@ -44,3 +43,13 @@ Handles filtering for effect application targets using team and tag conditions.
 
 # Projectile Spawn Guide
 
+<img alt="image" src="https://github.com/user-attachments/assets/c99af5b5-c315-4874-9e03-de7c784e5eb6" />
+
+Use `AN_SpawnProjectile` in the ability montage to define the timing at which the projectile is spawned.
+
+* **Projectile Class**: Projectile to spawn.
+* **Spawn Socket Name**: The socket on the skeletal mesh from which the projectile is spawned.
+
+---
+
+__End Of Document__
