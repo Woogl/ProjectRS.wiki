@@ -39,7 +39,7 @@ You can either use a GE asset directly or reference an effect data table.
 Handles filtering for effect application targets using team and tag conditions.
 * **Max Effect Apply Count**: Limit on effect application counts (0 means no limit).
 
---- 
+---
 
 # Projectile Spawn Guide
 
@@ -52,4 +52,4 @@ Use `AN_SpawnProjectile` in the ability montage to define the timing at which th
 
 ---
 
-__End Of Document__
+_End Of Document_
