@@ -3,7 +3,7 @@ An actor used for ranged attacks.
 It triggers an effect upon collision with another target.
 
 * **Examples**  
-Bullets, Arrows, Missiles
+Bullet, Arrow, Missile
 
 ---
 
