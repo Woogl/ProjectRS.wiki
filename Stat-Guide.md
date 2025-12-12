@@ -9,6 +9,7 @@ Attack, Defense, Current HP, Max MP
 ---
 
 # Attribute Table Guide
+
 `RsAbilitySet` is a data asset that defines the stats, abilities, effects granted to each character. It uses the `ABS_` prefix.  
 You can either edit stat tags and values directly in the ABS asset, or batch-edit them in a data table that uses `RsAttributeTableRow`.
 
@@ -17,16 +18,7 @@ You can either edit stat tags and values directly in the ABS asset, or batch-edi
 > ℹ️ For detailed information on Ability, refer to [**Ability Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Ability-Guide)  
 > ℹ️ For detailed information on Effect, refer to [**Effect Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)
 
----
-
-# Stat Tag Guide
-
-> ⚠️ New `GameplayAttribute` classes can only be added via C++ code. Please contact a programmer.
-
-Mappings between stat tags and attribute is required.  
-Stat tags are used during the initialization process of `RsAbilitySystemComponent`.
-
-<img alt="image" src="https://github.com/user-attachments/assets/ba3a1409-a63f-428f-b7a6-4d9768489ae6" />
+> ⚠️ New stat can only be added via C++ code. Please contact a programmer.
 
 ---
 
@@ -51,6 +43,30 @@ These are especially useful in effect data tables.
 Registered tags in `Coefficients` can be used in coefficient scripts.
 
 <img alt="image" src="https://github.com/user-attachments/assets/2ee9c2f1-86ab-456d-bcfe-dd0b195b8f91" />
+
+---
+
+# Attribute Development Guide for Programmer
+
+The stats in our game are a type of `FGameplayAttributeData`.
+You simply need to define and implement the required attributes in a class that inherits from `URsAttributeSetBase`.
+
+* **Examples**
+  * `RsHealthSet`
+  * `RsAttackSet`
+  * `RsSpeedSet`
+
+<img alt="image" src="https://github.com/user-attachments/assets/dfaa4d65-9ed9-4ba4-9c12-078f0012d5ca" />
+
+## Register Stat Tags
+
+Gameplay Tags can be mapped to attributes and used for various purposes.  
+To take advantage of this feature, you must register the tag corresponding to each attribute by calling `URsAttributeSetBase::RegisterTagToStat()` in the constructor of the attribute class.
+
+## Register Coefficient Tags
+
+The coefficient script parses formulas using the Gameplay tag names that correspond to coefficient stats.  
+To take advantage of this feature, you must register the tag corresponding to each attribute by calling `URsAttributeSetBase::RegisterTagToCoefficient()` in the constructor of the attribute class.
 
 ---
 
