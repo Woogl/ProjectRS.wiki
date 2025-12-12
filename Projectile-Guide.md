@@ -32,6 +32,9 @@ Add visual components using the Mesh or Niagara effects of your choice.
 An effect that is applied upon collision with another target.  
 You can either use a GE asset directly or reference an effect data table.
 
+> ℹ️ For more details on Effect, refer to [**🔗 Effect Guide**](https://github.com/Woogl/ProjectRS/wiki/Effect-Guide)  
+> ℹ️ For more details on Effect table, refer to [**🔗 Effect Table Guide**](https://github.com/Woogl/ProjectRS/wiki/Effect-Table-Guide)  
+
 ## Effect Filter
 
 <img width="377" height="277" alt="image" src="https://github.com/user-attachments/assets/83152b3c-bee2-4759-aab9-c3e0e5a632da" />
