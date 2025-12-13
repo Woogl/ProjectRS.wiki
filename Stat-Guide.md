@@ -27,6 +27,8 @@ You can either edit stat tags and values directly in the ABS asset, or batch-edi
 We developed simple formula-style scripts to manage various coefficients that reference stats.  
 These are especially useful in effect data tables.
 
+> ℹ️ For detailed information on effect data table, refer to [**Effect Data Table Guide 🔗**](https://github.com/Woogl/ProjectRS/wiki/Effect-Data-Table-Guide)
+
 ## Rules
 1. Basic arithmetic operators are supported. `+-*/`
 2. Round brackets parentheses are supported. `()`
