@@ -43,7 +43,7 @@ It is especially useful in effect tables.
 
 ---
 
-# Attribute Development Guide for Programmer
+# Development Guide for Programmer
 
 The stats in our game are a type of `FGameplayAttributeData`.  
 You need to define and implement the required attributes in a class that inherits from `URsAttributeSetBase`.
