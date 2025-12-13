@@ -1,3 +1,22 @@
+# Definition
+
+An entity that can be controlled by a player or AI.  
+It is capable of engaging in combat.
+
+* **Examples**:
+Player Character, Enemy Character
+
+***
+
+# Creation Guide 
+Create an blueprint class by inheriting from ‘RsPlayerCharacter’ for player character, or ‘RsEnemyCharacter’ for enemy character.
+
+* **Mesh**: Skeletal mesh that is visualized.
+* **Team Id**: It used to determine ally/enemy relationships and for targeting filters.
+* **Ability Sets**: Data sets that need to initialize ability system.
+
+***
+
 # Ability Set
 
 `RsAbilitySet` is a data set needed to initialize a character’s ability system.  
