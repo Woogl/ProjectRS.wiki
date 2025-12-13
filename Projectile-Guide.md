@@ -7,7 +7,7 @@ Bullet, Arrow, Missile
 
 ---
 
-# Projectile Actor Creation Guide
+# Creation Guide
 
 Create an actor blueprint class by inheriting from `RsProjectile`.
 
@@ -48,7 +48,7 @@ Handles filtering for effect application targets using team and tag conditions.
 
 ---
 
-# Projectile Spawn Guide
+# How to Spawn Projectile
 
 <img alt="image" src="https://github.com/user-attachments/assets/c99af5b5-c315-4874-9e03-de7c784e5eb6" />
 
