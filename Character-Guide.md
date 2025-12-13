@@ -9,11 +9,18 @@ Player Character, Enemy Character
 ***
 
 # Creation Guide 
-Create an blueprint class by inheriting from ‘RsPlayerCharacter’ for player character, or ‘RsEnemyCharacter’ for enemy character.
+Create an blueprint class by inheriting from `RsPlayerCharacter` for player, or `RsEnemyCharacter` for enemy.
 
 * **Mesh**: Skeletal mesh that is visualized.
 * **Team Id**: It used to determine ally/enemy relationships and for targeting filters.
-* **Ability Sets**: Data sets that need to initialize ability system.
+  * `ERsTeamId::Player`
+  * `ERsTeamId::Enemy`
+  * `ERsTeamId::Neutral`
+* **Ability Sets**: Data sets that need to initialize ability system.  
+* **Portrait**: Character's portrait displayed in UI.
+* **CharacterName**: Character's name displayed in UI.
+* **Description**: Character's description displayed in UI.
+****
 
 ***
 
