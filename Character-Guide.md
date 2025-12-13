@@ -3,7 +3,7 @@
 An entity that can be controlled by a player or AI.  
 It is capable of engaging in combat.
 
-* **Examples**:
+* **Examples**  
 Player Character, Enemy Character
 
 ***
