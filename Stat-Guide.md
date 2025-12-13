@@ -43,8 +43,8 @@ These are especially useful in effect data tables.
 
 # Attribute Development Guide for Programmer
 
-The stats in our game are a type of `FGameplayAttributeData`.
-You simply need to define and implement the required attributes in a class that inherits from `URsAttributeSetBase`.
+The stats in our game are a type of `FGameplayAttributeData`.  
+You need to define and implement the required attributes in a class that inherits from `URsAttributeSetBase`.
 
 * **Examples**
   * `RsHealthSet`
