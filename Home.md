@@ -9,7 +9,7 @@ Aility system is based on UE5's Gameplay Ability System.
 * [Effect Table Guide](https://github.com/Woogl/ProjectRS/wiki/Effect-Table-Guide)
 * [Damage Effect Guide](https://github.com/Woogl/ProjectRS/wiki/Damage-Effect-Guide)
 ### [Stat Guide](https://github.com/Woogl/ProjectRS/wiki/Stat-Guide)
-### [Chracter Setting Guide](https://github.com/Woogl/ProjectRS/wiki/Character-Setting-Guide)
+### [Chracter Guide](https://github.com/Woogl/ProjectRS/wiki/Character-Guide)
 
 ---
 
