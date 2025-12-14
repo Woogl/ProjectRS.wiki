@@ -7,7 +7,7 @@ You can also switch the camera perspective during gameplay.
 
 ---
 
-# Provided Camera Views
+# Camera Views Options
 
 ## Third-Person View
 
@@ -64,9 +64,9 @@ This is an AnimNotifyState used to temporarily switch camera perspective to Acti
 
 <img alt="image" src="https://github.com/user-attachments/assets/c65b36ab-683b-4af8-a9c4-74f0214588a5" />
 
-* **Desired Location** : The camera’s local position in pawn space while it’s switched to Action View.
-* **Desired Rotation** : The camera's local rotation in pawn space while it's switched to Action View.
-* **Desired FOV** : The camera's FOV while it's switched to Action View.
+* **Desired Location** : The player's camera local position in pawn space while it’s switched to Action View.
+* **Desired Rotation** : The player's local rotation in pawn space while it's switched to Action View.
+* **Desired FOV** : The player's FOV while it's switched to Action View.
 * **Lock Look Input** : Whether to block user input for camera movement while it's switched to Action View.
 
 ## Rs Camera Library
